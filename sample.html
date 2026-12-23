@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dummy Landing Page</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; color: var(--text); background: #f8fafc; line-height: 1.6; }
+    header { background: var(--surface); border-bottom: 1px solid var(--border); position: sticky; top: 0; }
+    .container { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+    .nav { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+    .brand { font-weight: 700; font-size: 1.1rem; text-decoration: none; color: var(--text); }
+    .nav-links { display: flex; gap: 20px; list-style: none; }
+    .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.95rem; }
+    .hero { background: var(--bg); color: #fff; padding: 72px 0; text-align: center; }
+    .hero h1 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 12px; }
+    .hero p { color: #cbd5e1; max-width: 580px; margin: 0 auto 24px; }
+    .btn { display: inline-block; background: var(--accent); color: #fff; padding: 12px 22px; border-radius: 8px; text-decoration: none; font-weight: 600; border: none; cursor: pointer; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; padding: 48px 0; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 24px; }
+    .card h2 { font-size: 1.1rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    footer { border-top: 1px solid var(--border); padding: 24px 0; text-align: center; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#">BrandName</a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Dummy Template Web Page</h1>
+        <p>Placeholder hero copy for testing responsiveness, typography, spacing, and call-to-action buttons.</p>
+        <button class="btn" id="demoBtn" type="button">Test Action</button>
+      </div>
+    </section>
+
+    <section id="features" class="container grid">
+      <article class="card">
+        <h2>Feature One</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor.</p>
+      </article>
+      <article class="card">
+        <h2>Feature Two</h2>
+        <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</p>
+      </article>
+      <article class="card">
+        <h2>Feature Three</h2>
+        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container">© 2026 Dummy Site · Placeholder Footer</div>
+  </footer>
+
+  <script>
+    document.getElementById("demoBtn").addEventListener("click", () => {
+      alert("Dummy button clicked!");
+    });
+  </script>
+</body>
+</html>
